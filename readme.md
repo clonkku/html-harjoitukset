@@ -19,7 +19,7 @@ Tein tehtävät 1, 2, 3, 4 ja 7 samaan tiedostoon.
 
 # JS-moduuli 3
 
-Linkki JS-moduulin 3 kansioon ---
+Linkki JS-moduulin 3 kansioon https://users.metropolia.fi/~viliil/html-harjoitukset/JS-moduuli3/
 Tehdyt tehtävät:
 
 Tehtävä 1: 2 p
@@ -38,7 +38,7 @@ En ollut varma pitikö tehtävässä 5 toistettu luku lisätä myös listaan jot
 
 # JS-moduuli 4
 
-Linkki JS-moduulin 4 kansioon ---
+Linkki JS-moduulin 4 kansioon https://users.metropolia.fi/~viliil/html-harjoitukset/JS-moduuli4/
 Tehdyt tehtävät:
 
 Tehtävä 1: 2 p
