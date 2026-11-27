@@ -1,0 +1,109 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #333333;
+}
+
+nav {
+    width: 80%;
+    margin: auto;
+    padding: 15px;
+    background-color: #cccccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    background-color: #4f4f4f;
+    color: #ffffff;
+    padding: 15px;
+}
+
+.links {
+    display: flex;
+    gap: 30px;
+}
+
+.links a {
+    color: #333333;
+    text-decoration: none;
+}
+
+/* Main tab */
+
+main {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    background-color: #dddddd;
+    text-align: center;
+}
+
+h1 {
+    margin: 50px;
+    font-size: 40px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.description {
+    padding: 20px;
+    font-size: 17px;
+}
+
+/* Products tab */
+
+.products {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.product-card {
+    width: 33%;
+    padding: 15px;
+    background-color: #cccccc;
+    border: 1px solid #999999;
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.product-name {
+    font-style: italic;
+}
+
+/* Contact tab */
+
+.contact-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.contact-info {
+    width: 40%;
+    padding: 20px;
+    background-color: #cccccc;
+}
+
+.contact-map {
+    width: 60%;
+}
+
+.contact-map img {
+    width: 100%;
+    height: 704px;
+    object-fit: cover;
+}
