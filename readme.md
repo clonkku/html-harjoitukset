@@ -52,3 +52,12 @@ Tehtävä 4: 2 p
 Tehtävä 7: 2 p
 
 Yhteensä 10 p
+
+# Python Flask -palvelin
+
+Linkki Python Flask -palvelimen kansioon https://users.metropolia.fi/~viliil/html-harjoitukset/python-flask%20palvelin/ 
+Tehdyt tehtävät:
+
+Tehtävä 2: 10 p
+
+Yhteensä 10 p
